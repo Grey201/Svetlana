@@ -1,0 +1,14 @@
+---
+const { label, href, variant } = Astro.props;
+const external = /^https?:/.test(href ?? '');
+const download = !external && (href ?? '').toLowerCase().endsWith('.pdf');
+---
+{label && href && (
+  <a
+    href={href}
+    class:list={['btn', variant === 'out' && 'btn-out']}
+    target={external ? '_blank' : undefined}
+    rel={external ? 'noopener' : undefined}
+    download={download || undefined}
+  >{label}</a>
+)}

@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import BlockRenderer from '../components/BlockRenderer.astro';
+import { reader } from '../lib/reader';
+
+const home = await reader.singletons.home.read();
+---
+<Base title={home?.title}>
+  <BlockRenderer blocks={home?.blocks ?? []} />
+</Base>

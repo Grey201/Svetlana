@@ -1,0 +1,25 @@
+---
+import Markdoc from '@markdoc/markdoc';
+import Base from '../../layouts/Base.astro';
+import { reader } from '../../lib/reader';
+
+export async function getStaticPaths() {
+  const all = await reader.collections.posts.all();
+  return all.filter((p) => !p.entry.draft).map((p) => ({ params: { slug: p.slug } }));
+}
+
+const { slug } = Astro.params;
+const post = await reader.collections.posts.read(slug!);
+if (!post) return Astro.redirect('/blog');
+const { node } = await post.content();
+const html = Markdoc.renderers.html(Markdoc.transform(node));
+---
+<Base title={`${post.title} | Svetlana Smirnova`} description={post.summary}>
+  <article class="mx-auto max-w-[760px] px-5 py-[52px] md:py-[72px]">
+    <a href="/blog" class="eyebrow">← Блог</a>
+    <h1 class="mb-3 mt-5 font-serif text-[40px] leading-tight md:text-[56px]">{post.title}</h1>
+    <div class="note mb-8">{post.date}</div>
+    {post.cover && <img src={post.cover} alt="" class="mb-8 w-full rounded-[28px]" />}
+    <div class="post" set:html={html} />
+  </article>
+</Base>

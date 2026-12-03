@@ -1,0 +1,6 @@
+---
+const { data: d } = Astro.props;
+---
+<div class="border-y border-[#ffffff12] p-[15px] text-center text-[11px] tracking-[.15em] text-gold">
+  {d.items.map((i) => `★ ${i}`).join('　')}
+</div>

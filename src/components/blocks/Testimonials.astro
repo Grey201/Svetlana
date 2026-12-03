@@ -1,0 +1,17 @@
+---
+import Section from '../Section.astro';
+import Heading from '../Heading.astro';
+const { data: d } = Astro.props;
+---
+<Section id={d.anchor}>
+  <Heading {...d} />
+  <div class="grid gap-3.5 md:grid-cols-3">
+    {d.items.map((t) => (
+      <div class="rounded-[22px] border border-dashed border-[#ffffff22] p-6 text-[#8f887e]">
+        {t.photo && <img src={t.photo} alt="" class="mb-4 size-14 rounded-full object-cover" />}
+        <p class="whitespace-pre-line">{t.quote}</p>
+        <p class="mt-6">{t.author}</p>
+      </div>
+    ))}
+  </div>
+</Section>

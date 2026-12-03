@@ -1,0 +1,6 @@
+---
+const { id, class: cls = '' } = Astro.props;
+---
+<section id={id || undefined} class:list={['border-t border-[#ffffff12]', cls]}>
+  <div class="wrap"><slot /></div>
+</section>

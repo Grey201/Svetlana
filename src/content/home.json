@@ -1,0 +1,295 @@
+{
+  "title": "Svetlana Smirnova | Brand Strategy",
+  "blocks": [
+    {
+      "discriminant": "hero",
+      "value": {
+        "eyebrow": "★ 10+ лет в бренд-маркетинге · Brand Strategist",
+        "title": "Светлана",
+        "accent": "Смирнова",
+        "lead": "Помогаю компаниям превращать продукт в сильный бренд: находить ценность для потребителя, формулировать позиционирование и выстраивать коммуникацию, которая работает на бизнес.",
+        "primary": {
+          "label": "Обсудить задачу →",
+          "href": "#contact"
+        },
+        "secondary": {
+          "label": "Посмотреть проекты",
+          "href": "/projects"
+        },
+        "image": "/assets/hero.png"
+      }
+    },
+    {
+      "discriminant": "ticker",
+      "value": {
+        "items": [
+          "BRAND STRATEGY",
+          "POSITIONING",
+          "COMMUNICATIONS",
+          "BTL & EXPERIENCE",
+          "PR & CONTENT"
+        ]
+      }
+    },
+    {
+      "discriminant": "cards",
+      "value": {
+        "anchor": "expertise",
+        "eyebrow": "What I do",
+        "title": "Три направления экспертизы",
+        "accent": "",
+        "columns": "3",
+        "items": [
+          {
+            "title": "01 · Strategy",
+            "text": "Positioning · Brand Platform · Portfolio · Innovation"
+          },
+          {
+            "title": "02 · Communication",
+            "text": "Brand Idea · Communication Strategy · Content · Launch"
+          },
+          {
+            "title": "03 · Product Building",
+            "text": "Consumer Insight · JTBD · Value Proposition · Concept Development"
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "split",
+      "value": {
+        "anchor": "services",
+        "eyebrow": "Консультация 1:1",
+        "title": "Стратегическая\nбренд-сессия",
+        "accent": "",
+        "lead": "90 минут сфокусированной работы над вашей задачей: диагностика, стратегический приоритет и конкретный план действий.",
+        "button": {
+          "label": "",
+          "href": ""
+        },
+        "panelTitle": "На выходе",
+        "panelLines": [
+          "✓ Диагностика ключевой проблемы",
+          "✓ Стратегический фокус и приоритет",
+          "✓ Рекомендации по positioning и communication",
+          "✓ План следующих действий"
+        ]
+      }
+    },
+    {
+      "discriminant": "feature",
+      "value": {
+        "anchor": "intensive",
+        "eyebrow": "Интенсив в прямом эфире · старт [дата]",
+        "title": "BRAND FROM SCRATCH:",
+        "accent": "Create the Next Food Brand",
+        "lead": "За 6 недель создадим с нуля consumer-бренд: consumer problem → insight → category → positioning → brand idea → naming → identity → packaging → communication → launch pitch.",
+        "button": {
+          "label": "Программа интенсива ↓",
+          "href": "/Brand_from_scratch_program.pdf"
+        },
+        "sideSmall": "Формат мастерской",
+        "sideTitle": "6 недель",
+        "sideText": "4–5 человек в команде. От анализа категории до готового бренда и business pitch."
+      }
+    },
+    {
+      "discriminant": "split",
+      "value": {
+        "anchor": "course",
+        "eyebrow": "Авторский курс · старт [дата]",
+        "title": "Маркетинг для Product Builders:",
+        "accent": "как найти уникальную идею",
+        "lead": "Пошаговая система поиска, валидации и упаковки продуктовых идей.",
+        "button": {
+          "label": "Программа курса ↓",
+          "href": "/Product_Builders_program.pdf"
+        },
+        "panelTitle": "Что внутри",
+        "panelLines": [
+          "01 · Найти реальную проблему",
+          "02 · Проверить спрос через CustDev",
+          "03 · Создать Value Proposition и MVP"
+        ]
+      }
+    },
+    {
+      "discriminant": "projectsTeaser",
+      "value": {
+        "anchor": "",
+        "eyebrow": "Selected portfolio",
+        "title": "Мои проекты",
+        "accent": "",
+        "lead": "Стратегия, 360° communications, PR, sponsorship и experiential. На главной только обзор. Полные кейсы вынесены на отдельную страницу.",
+        "button": {
+          "label": "Смотреть все проекты →",
+          "href": "/projects"
+        },
+        "items": [
+          "Стратегические",
+          "Коммуникационные",
+          "BTL / Experiential",
+          "PR / Content"
+        ]
+      }
+    },
+    {
+      "discriminant": "cards",
+      "value": {
+        "anchor": "difference",
+        "eyebrow": "What makes me different",
+        "title": "Стратегия, которая работает в бизнесе",
+        "accent": "",
+        "columns": "3",
+        "items": [
+          {
+            "title": "01 · Business first",
+            "text": "Не креатив ради креатива. Решение связано с consumer behaviour, коммерческой задачей и business result."
+          },
+          {
+            "title": "02 · Consumer first",
+            "text": "Работа начинается с consumer problem, occasion, JTBD и insight, а не с описания продукта."
+          },
+          {
+            "title": "03 · Strategy → Execution",
+            "text": "Стратегия переводится в product, identity, communication, content и launch plan."
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "download",
+      "value": {
+        "anchor": "brand-audit",
+        "eyebrow": "Получить бонус",
+        "title": "10 вопросов бренд-аудита, которые покажут, где продукт теряет клиентов и деньги",
+        "accent": "",
+        "lead": "Практический чек-лист для диагностики идеи, positioning, value proposition и коммуникаций. 7 страниц, A4, версия для печати.",
+        "button": {
+          "label": "Открыть PDF →",
+          "href": "https://danone-my.sharepoint.com/personal/svetlana_smirnova1_danone_com/_layouts/15/viewer.aspx?sourcedoc={555b3be9-cfe5-4b58-9d66-38cc4997b1bb}&web=1"
+        },
+        "previewEyebrow": "Практический чек-лист",
+        "previewTitle": "10 вопросов бренд-аудита",
+        "previewLines": [
+          "Смыслы и позиционирование",
+          "Аудитория и спрос",
+          "Упаковка и коммуникации"
+        ],
+        "previewNote": "8–10 · сильный фундамент\n4–7 · утечки смыслов\n0–3 · зона высокого риска"
+      }
+    },
+    {
+      "discriminant": "about",
+      "value": {
+        "anchor": "about",
+        "eyebrow": "Обо мне",
+        "title": "Consumer. Brand.",
+        "accent": "Business.",
+        "image": "/assets/hero.png",
+        "paragraphs": [
+          "10+ лет работаю с брендами в международных компаниях и разных consumer-категориях. Прошла путь от experiential и activation до brand strategy, innovation и portfolio management.",
+          "Поэтому смотрю на бренд одновременно с трех сторон: consumer, brand и business. Сильная стратегия начинается с понимания человеческой потребности и права бренда закрывать её убедительнее конкурентов."
+        ]
+      }
+    },
+    {
+      "discriminant": "logos",
+      "value": {
+        "anchor": "brands",
+        "eyebrow": "Brands & companies",
+        "title": "Опыт работы с международными брендами",
+        "accent": "",
+        "items": [
+          "Danone Nutricia",
+          "Coca-Cola",
+          "PepsiCo",
+          "LVMH",
+          "BAT"
+        ]
+      }
+    },
+    {
+      "discriminant": "testimonials",
+      "value": {
+        "anchor": "testimonials",
+        "eyebrow": "Testimonials",
+        "title": "Отзывы и рекомендации",
+        "accent": "",
+        "items": [
+          {
+            "quote": "«С чем пришли → что сделали → какой результат получили».",
+            "author": "[Имя · должность · проект]"
+          },
+          {
+            "quote": "«Здесь будет отзыв клиента о стратегической работе».",
+            "author": "[Имя · должность · проект]"
+          },
+          {
+            "quote": "«Здесь будет отзыв участника курса или мастерской».",
+            "author": "[Имя · должность · проект]"
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "resume",
+      "value": {
+        "anchor": "resume",
+        "eyebrow": "Full professional background",
+        "title": "Моё резюме",
+        "accent": "",
+        "lead": "Brand & Portfolio Marketing Leader с 10+ годами опыта в Danone Nutricia, Coca-Cola, PepsiCo, LVMH и BAT. Brand strategy, innovation, P&L, pricing & PPA, analytics, shopper activation и cross-functional leadership.",
+        "primary": {
+          "label": "Открыть CV →",
+          "href": "https://danone-my.sharepoint.com/personal/svetlana_smirnova1_danone_com/_layouts/15/viewer.aspx?sourcedoc={c8bf7106-2126-4f34-a899-cb27712b8771}&web=1"
+        },
+        "secondary": {
+          "label": "Скачать PDF ↓",
+          "href": "https://danone-my.sharepoint.com/personal/svetlana_smirnova1_danone_com/_layouts/15/viewer.aspx?sourcedoc={c8bf7106-2126-4f34-a899-cb27712b8771}&web=1"
+        }
+      }
+    },
+    {
+      "discriminant": "stats",
+      "value": {
+        "anchor": "achievements",
+        "eyebrow": "Achievements",
+        "title": "Опыт в цифрах",
+        "accent": "",
+        "items": [
+          {
+            "value": "50+",
+            "label": "Запущенных брендов и стратегий"
+          },
+          {
+            "value": "95%",
+            "label": "Клиентов возвращаются с новыми задачами"
+          },
+          {
+            "value": "×2",
+            "label": "Средний рост конверсии после переупаковки"
+          },
+          {
+            "value": "10+",
+            "label": "Лет в бренд-маркетинге"
+          }
+        ]
+      }
+    },
+    {
+      "discriminant": "cta",
+      "value": {
+        "anchor": "contact",
+        "eyebrow": "Готовы усилить бренд?",
+        "title": "Давайте обсудим следующий проект",
+        "accent": "",
+        "lead": "Определим задачу, формат работы и результат, который должен создать бренд.",
+        "button": {
+          "label": "",
+          "href": ""
+        }
+      }
+    }
+  ]
+}

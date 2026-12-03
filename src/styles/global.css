@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #11110f;
+  --color-card: #151512;
+  --color-gold: #d6c09a;
+  --color-muted: #aaa397;
+  --color-ink: #eee8dc;
+  --color-brand: #176fc1;
+  --font-serif: Georgia, serif;
+  --font-sans: Arial, sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply bg-bg font-sans text-base text-ink; }
+}
+
+@layer components {
+  .wrap { @apply mx-auto max-w-[1180px] px-5 py-[52px] md:px-7 md:py-[72px]; }
+  .eyebrow { @apply text-[10px] uppercase tracking-[.2em] text-gold; }
+  .h2 { @apply mb-6 mt-3 font-serif text-[40px] md:text-[52px]; }
+  .lead { @apply text-[19px] leading-[1.7] text-[#c8c0b2]; }
+  .btn { @apply mr-[7px] mt-2 inline-block rounded-full bg-gold px-5 py-[13px] text-[11px] font-bold uppercase tracking-[.12em] text-[#171614]; }
+  .btn-out { @apply border border-[#d6c09a66] bg-transparent text-ink; }
+  .panel { @apply rounded-[28px] border border-[#ffffff14] bg-card p-7; }
+  .note { @apply text-[11px] text-[#6f6a62]; }
+
+  /* Текст статей блога */
+  .post { @apply text-[17px] leading-[1.75] text-[#d8d0c2]; }
+  .post article > * + * { @apply mt-5; }
+  .post h2 { @apply mt-10 font-serif text-3xl text-ink; }
+  .post h3 { @apply mt-8 font-serif text-2xl text-ink; }
+  .post a { @apply text-gold underline; }
+  .post ul { @apply list-disc pl-6; }
+  .post ol { @apply list-decimal pl-6; }
+  .post blockquote { @apply border-l-2 border-gold pl-5 text-muted; }
+}

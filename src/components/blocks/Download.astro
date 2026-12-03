@@ -1,0 +1,21 @@
+---
+import Section from '../Section.astro';
+import Heading from '../Heading.astro';
+import Btn from '../Btn.astro';
+const { data: d } = Astro.props;
+---
+<Section id={d.anchor}>
+  <div class="grid gap-[22px] md:grid-cols-2">
+    <div>
+      <Heading {...d} />
+      <p class="lead whitespace-pre-line">{d.lead}</p>
+      <Btn {...d.button} />
+    </div>
+    <div class="min-h-[320px] rounded-xl bg-white p-[26px] text-[#191815] shadow-[0_12px_40px_#0005]">
+      <div class="eyebrow">{d.previewEyebrow}</div>
+      <h3 class="my-4 font-serif text-[30px]">{d.previewTitle}</h3>
+      {d.previewLines.map((l) => <p class="my-4">{l}</p>)}
+      <p class="note whitespace-pre-line">{d.previewNote}</p>
+    </div>
+  </div>
+</Section>

@@ -1,0 +1,28 @@
+---
+import Base from '../../layouts/Base.astro';
+import { reader } from '../../lib/reader';
+
+const all = await reader.collections.posts.all();
+const posts = all
+  .filter((p) => !p.entry.draft)
+  .sort((a, b) => String(b.entry.date).localeCompare(String(a.entry.date)));
+---
+<Base title="Блог | Svetlana Smirnova">
+  <header class="wrap">
+    <div class="eyebrow">Блог</div>
+    <h1 class="my-[18px] font-serif text-[48px] md:text-[72px]">Заметки</h1>
+    {posts.length === 0 && <p class="lead">Пока нет записей. Добавьте первую в админке: /keystatic → Блог.</p>}
+    <div class="mt-8 grid gap-5 md:grid-cols-2">
+      {posts.map(({ slug, entry: p }) => (
+        <a href={`/blog/${slug}`} class="overflow-hidden rounded-[28px] border border-[#ffffff14] bg-card">
+          {p.cover && <img src={p.cover} alt="" loading="lazy" class="h-[200px] w-full object-cover" />}
+          <div class="p-6">
+            <div class="eyebrow">{p.date}</div>
+            <h2 class="my-3 font-serif text-[26px]">{p.title}</h2>
+            <p class="leading-[1.55] text-muted">{p.summary}</p>
+          </div>
+        </a>
+      ))}
+    </div>
+  </header>
+</Base>

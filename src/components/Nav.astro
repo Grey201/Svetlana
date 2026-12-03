@@ -1,0 +1,22 @@
+---
+const { first, last, links = [] } = Astro.props;
+const linkCls = 'text-[11px] uppercase tracking-[.12em] text-muted hover:text-gold';
+---
+<nav class="sticky top-0 z-20 border-b border-[#ffffff12] bg-[#11110fee] backdrop-blur-md">
+  <div class="mx-auto flex max-w-[1180px] items-center justify-between gap-5 px-5 py-[13px] md:px-7">
+    <a href="/" class="inline-flex items-center gap-2 rounded-full bg-brand px-3.5 py-2 text-[10px] tracking-[.24em] text-white md:gap-[13px] md:px-[22px] md:py-2.5 md:text-xs">
+      <span>{first}</span>
+      <span class="grid size-7 place-items-center rounded-full bg-white text-base text-brand">★</span>
+      <span>{last}</span>
+    </a>
+    <div class="hidden md:flex md:gap-[18px]">
+      {links.map((l) => <a href={l.href} class={linkCls}>{l.label}</a>)}
+    </div>
+    <details class="relative md:hidden">
+      <summary class={`cursor-pointer list-none ${linkCls}`}>Меню</summary>
+      <div class="absolute right-0 top-9 flex w-56 flex-col gap-4 rounded-2xl border border-[#ffffff14] bg-card p-5">
+        {links.map((l) => <a href={l.href} class={linkCls}>{l.label}</a>)}
+      </div>
+    </details>
+  </div>
+</nav>

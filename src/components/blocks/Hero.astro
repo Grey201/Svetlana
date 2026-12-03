@@ -1,0 +1,14 @@
+---
+import Btn from '../Btn.astro';
+const { data: d } = Astro.props;
+---
+<header class="wrap grid items-center gap-[45px] md:min-h-[78vh] md:grid-cols-[1.15fr_.85fr]">
+  <div>
+    <div class="eyebrow">{d.eyebrow}</div>
+    <h1 class="my-6 font-serif text-[58px] leading-[.9] md:text-[82px]">{d.title}<br /><span class="text-gold">{d.accent}</span></h1>
+    <p class="lead whitespace-pre-line">{d.lead}</p>
+    <Btn {...d.primary} />
+    <Btn {...d.secondary} variant="out" />
+  </div>
+  {d.image && <img src={d.image} alt="Портрет" class="aspect-[4/5] w-full rounded-[32px] object-cover object-top" />}
+</header>

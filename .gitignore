@@ -1,0 +1,7 @@
+node_modules
+dist
+.astro
+.env
+#Other
+readme.md
+readme_for_me.md

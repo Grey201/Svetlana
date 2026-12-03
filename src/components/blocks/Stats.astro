@@ -1,0 +1,15 @@
+---
+import Section from '../Section.astro';
+import Heading from '../Heading.astro';
+const { data: d } = Astro.props;
+---
+<Section id={d.anchor}>
+  <Heading {...d} />
+  <div class="grid grid-cols-2 gap-3.5 md:grid-cols-4">
+    {d.items.map((s) => (
+      <div class="border-t border-[#d6c09a55] px-2 py-6">
+        <strong class="mb-2.5 block font-serif text-[52px] font-normal text-gold">{s.value}</strong>{s.label}
+      </div>
+    ))}
+  </div>
+</Section>

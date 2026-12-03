@@ -1,0 +1,30 @@
+---
+import '../styles/global.css';
+import Nav from '../components/Nav.astro';
+import { reader } from '../lib/reader';
+
+const { title, description } = Astro.props;
+const s = await reader.singletons.settings.read();
+const pageTitle = title || s?.siteTitle || 'Site';
+const pageDescription = description || s?.description || '';
+---
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>{pageTitle}</title>
+    {pageDescription && <meta name="description" content={pageDescription} />}
+    <meta property="og:title" content={pageTitle} />
+    {pageDescription && <meta property="og:description" content={pageDescription} />}
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    {s?.analytics && <Fragment set:html={s.analytics} />}
+  </head>
+  <body>
+    <Nav first={s?.nameFirst} last={s?.nameLast} links={s?.nav ?? []} />
+    <slot />
+    <footer class="border-t border-[#ffffff12] p-8 text-center text-[11px] tracking-[.14em] text-[#6f6a62]">
+      {s?.footer}
+    </footer>
+  </body>
+</html>

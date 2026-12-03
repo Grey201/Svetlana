@@ -1,0 +1,17 @@
+---
+import Section from '../Section.astro';
+import Heading from '../Heading.astro';
+const { data: d } = Astro.props;
+const cols = { '2': 'md:grid-cols-2', '3': 'md:grid-cols-3', '4': 'md:grid-cols-4' }[d.columns] ?? 'md:grid-cols-3';
+---
+<Section id={d.anchor}>
+  <Heading {...d} />
+  <div class={`grid gap-3.5 ${cols}`}>
+    {d.items.map((c) => (
+      <div class="panel">
+        <b class="text-gold">{c.title}</b>
+        <p class="my-4 whitespace-pre-line">{c.text}</p>
+      </div>
+    ))}
+  </div>
+</Section>

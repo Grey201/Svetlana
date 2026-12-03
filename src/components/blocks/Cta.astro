@@ -1,0 +1,13 @@
+---
+import Section from '../Section.astro';
+import Heading from '../Heading.astro';
+import Btn from '../Btn.astro';
+const { data: d } = Astro.props;
+---
+<Section id={d.anchor}>
+  <div class="text-center">
+    <Heading {...d} />
+    <p class="lead whitespace-pre-line">{d.lead}</p>
+    <Btn {...d.button} />
+  </div>
+</Section>

@@ -1,0 +1,22 @@
+---
+import Section from '../Section.astro';
+import Heading from '../Heading.astro';
+import Btn from '../Btn.astro';
+const { data: d } = Astro.props;
+---
+<Section id={d.anchor}>
+  <div class="panel">
+    <div class="grid gap-[22px] md:grid-cols-2">
+      <div>
+        <Heading {...d} />
+        <p class="lead whitespace-pre-line">{d.lead}</p>
+        <Btn {...d.button} />
+      </div>
+      <div class="rounded-[28px] bg-gold p-7 text-[#171614]">
+        <small>{d.sideSmall}</small>
+        <h3 class="h2">{d.sideTitle}</h3>
+        <p class="whitespace-pre-line">{d.sideText}</p>
+      </div>
+    </div>
+  </div>
+</Section>

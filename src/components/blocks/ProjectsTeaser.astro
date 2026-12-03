@@ -1,0 +1,22 @@
+---
+import Section from '../Section.astro';
+import Heading from '../Heading.astro';
+import Btn from '../Btn.astro';
+const { data: d } = Astro.props;
+---
+<Section id={d.anchor}>
+  <div class="grid gap-[22px] md:grid-cols-2">
+    <div>
+      <Heading {...d} />
+      <p class="lead whitespace-pre-line">{d.lead}</p>
+      <Btn {...d.button} />
+    </div>
+    <div class="grid grid-cols-2 gap-3 md:grid-cols-4">
+      {d.items.map((t, i) => (
+        <div class="rounded-[22px] border border-[#ffffff14] bg-card p-[22px]">
+          <b class="mb-[30px] block font-serif text-[28px] text-gold">{String(i + 1).padStart(2, '0')}</b>{t}
+        </div>
+      ))}
+    </div>
+  </div>
+</Section>

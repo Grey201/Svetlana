@@ -1,0 +1,7 @@
+---
+const { eyebrow, title, accent } = Astro.props;
+---
+{eyebrow && <div class="eyebrow">{eyebrow}</div>}
+{(title || accent) && (
+  <h2 class="h2 whitespace-pre-line">{title}{accent && <>{title && <br />}<span class="text-gold">{accent}</span></>}</h2>
+)}

@@ -1,0 +1,9 @@
+---
+import Section from '../Section.astro';
+import Heading from '../Heading.astro';
+const { data: d } = Astro.props;
+---
+<Section id={d.anchor}>
+  <Heading {...d} />
+  <div class="max-w-3xl">{d.paragraphs.map((p) => <p class="lead whitespace-pre-line">{p}</p>)}</div>
+</Section>

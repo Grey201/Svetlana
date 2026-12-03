@@ -1,0 +1,46 @@
+{
+  "nameFirst": "SVETLANA",
+  "nameLast": "SMIRNOVA",
+  "siteTitle": "Svetlana Smirnova | Brand Strategy",
+  "description": "Brand strategist: позиционирование, коммуникации и продуктовая стратегия для consumer-брендов. 10+ лет в международных компаниях.",
+  "nav": [
+    {
+      "label": "Экспертиза",
+      "href": "/#expertise"
+    },
+    {
+      "label": "Услуги",
+      "href": "/#services"
+    },
+    {
+      "label": "Интенсив",
+      "href": "/#intensive"
+    },
+    {
+      "label": "Курс",
+      "href": "/#course"
+    },
+    {
+      "label": "Проекты",
+      "href": "/projects"
+    },
+    {
+      "label": "Блог",
+      "href": "/blog"
+    },
+    {
+      "label": "Обо мне",
+      "href": "/#about"
+    },
+    {
+      "label": "CV",
+      "href": "/#resume"
+    },
+    {
+      "label": "Контакты",
+      "href": "/#contact"
+    }
+  ],
+  "footer": "SVETLANA SMIRNOVA · BRAND STRATEGY & COMMUNICATIONS",
+  "analytics": ""
+}

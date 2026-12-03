@@ -1,0 +1,28 @@
+---
+import Hero from './blocks/Hero.astro';
+import Ticker from './blocks/Ticker.astro';
+import Cards from './blocks/Cards.astro';
+import Split from './blocks/Split.astro';
+import Feature from './blocks/Feature.astro';
+import ProjectsTeaser from './blocks/ProjectsTeaser.astro';
+import Download from './blocks/Download.astro';
+import About from './blocks/About.astro';
+import Text from './blocks/Text.astro';
+import Logos from './blocks/Logos.astro';
+import Testimonials from './blocks/Testimonials.astro';
+import Resume from './blocks/Resume.astro';
+import Stats from './blocks/Stats.astro';
+import Cta from './blocks/Cta.astro';
+
+// Ключ = discriminant из keystatic.config.ts
+const map = {
+  hero: Hero, ticker: Ticker, cards: Cards, split: Split, feature: Feature,
+  projectsTeaser: ProjectsTeaser, download: Download, about: About, text: Text,
+  logos: Logos, testimonials: Testimonials, resume: Resume, stats: Stats, cta: Cta,
+};
+const { blocks = [] } = Astro.props;
+---
+{blocks.map((b) => {
+  const Block = map[b.discriminant];
+  return Block ? <Block data={b.value} /> : null;
+})}
